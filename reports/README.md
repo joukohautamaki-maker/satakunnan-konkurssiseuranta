@@ -1,6 +1,6 @@
 # Satakunnan ja lähialueiden konkurssiseuranta
 
-**Päivitetty:** 2026-11-01 12:08:44  
+**Päivitetty:** 2026-12-02 00:33:49  
 **Seurattavat kunnat (12 kpl):** Eurajoki, Harjavalta, Jämijärvi, Kankaanpää, Karvia, Kokemäki, Merikarvia, Nakkila, Pomarkku, Pori, Siikainen, Ulvila
 
 ---
